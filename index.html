@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Todo Application</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Todo Application — Vanilla JS</h1>
+      <p>DOM manipulation • event handling • async fetch • localStorage • edit • search • filters</p>
+    </header>
+
+    <section class="left">
+      <div class="input-row">
+        <input id="taskInput" type="text" placeholder="Enter a new task and press Enter">
+        <button id="addBtn">Add Task</button>
+      </div>
+
+      <div class="meta">
+        <div class="filters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="active">Active</button>
+          <button class="filter-btn" data-filter="completed">Completed</button>
+        </div>
+        <div class="small">Tip: Double-click a task to edit</div>
+      </div>
+
+      <ul id="taskList"></ul>
+    </section>
+
+    <aside class="right">
+      <div class="search">
+        <input id="searchInput" type="text" placeholder="Search tasks...">
+        <select id="sortSelect">
+          <option value="created_desc">Newest</option>
+          <option value="created_asc">Oldest</option>
+          <option value="alpha_asc">A → Z</option>
+          <option value="alpha_desc">Z → A</option>
+        </select>
+      </div>
+
+      <div id="info" class="stats"></div>
+      <div id="loadingArea"></div>
+      <div id="errorArea"></div>
+      <button id="clearCompleted" class="filter-btn">Clear completed</button>
+    </aside>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
